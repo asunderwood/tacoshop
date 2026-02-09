@@ -5,7 +5,7 @@ config files instead of exported or prefixing every call.  Made because I got
 sick of forgetting to set/unset something and prefer commandline flags over
 environment variables.
 
-Particularly helpful if you're doing a lot tweaking torch/triton tweaking.
+Particularly helpful if you're doing a lot torch/triton tweaking.
 
 Instead of:
 

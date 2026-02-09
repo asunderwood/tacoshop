@@ -6,11 +6,31 @@ build-backend = "hatchling.build"
 name = "tacoshop"
 version = "0.1.0"
 description = "Run commands with environment variables configured via TOML files"
+readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
+authors = [{ name = "Alex Underwood", email = "asunderwo@gmail.com" }]
+keywords = ["cli", "environment-variables", "toml", "developer-tools"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Utilities",
+]
 
 [project.scripts]
 tacoshop = "tacoshop.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/asunderwood/tacoshop"
+Repository = "https://github.com/asunderwood/tacoshop"
+Issues = "https://github.com/asunderwood/tacoshop/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/tacoshop"]
