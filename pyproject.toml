@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tacoshop"
+version = "0.1.0"
+description = "Run commands with environment variables configured via TOML files"
+license = "MIT"
+requires-python = ">=3.11"
+
+[project.scripts]
+tacoshop = "tacoshop.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tacoshop"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
